@@ -2,11 +2,11 @@
 'Description Documenter and Literate Programming system for Cuis Smalltalk.
 
 Author: Mariano Montone (marianomontone@gmail.com)'!
-!provides: 'Erudite' 1.0.288!
+!provides: 'Erudite' '1.0.289'!
 !requires: 'Cuis-Base' '7.9.8257' '7.*.*'!
-!requires: 'PetitParserBinding' 1 0 nil!
-!requires: 'PetitParser' 1 2 nil!
-!requires: 'Graphics-Files-Additional' 1 22 nil!
+!requires: 'PetitParserBinding' '1.0.0' '1.*.*'!
+!requires: 'PetitParser' '1.2.0' '1.*.*'!
+!requires: 'Graphics-Files-Additional' '1.22.0' '1.*.*'!
 SystemOrganization addCategory: #'Erudite-Books'!
 SystemOrganization addCategory: #'Erudite-Core'!
 SystemOrganization addCategory: #'Erudite-Latex'!
